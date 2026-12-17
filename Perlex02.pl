@@ -1,0 +1,12 @@
+@tools=("NCBI Virus", "ViralZone","ViPR");
+print"original array:@tools\n";
+push(@tools,"EMBoss");
+print"After push:@tools\n";
+pop(@tools);
+print"after pop:@tools\n";
+unshift(@tools,"VADR");
+print"after unshift :@tools\n";
+shift(@tools);
+print"after shift:@tools\n";
+splice(@tools,1,0,"BEAST");
+print"after insertion :@tools\n";
